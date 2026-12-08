@@ -1,0 +1,10 @@
+{
+  "name": "NPC Talk Stop",
+  "version": "0.1.0",
+  "zip": "NPC_Talk_Stop_by_Expand_{version}",
+  "versionFiles": [
+    "src/README_EN.txt",
+    "src/README_RU.txt",
+    "src/gamedata/scripts/nts_talk_stop.script"
+  ]
+}
